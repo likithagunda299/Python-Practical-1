@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "name": "Rahul",
+        "marks": [
+            85,
+            90,
+            78
+        ],
+        "total": 253,
+        "grade": "A",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough"
+    },
+    {
+        "id": 2,
+        "name": "Arjun",
+        "marks": [
+            70,
+            75,
+            80
+        ],
+        "total": 225,
+        "grade": "B",
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh"
+    },
+    {
+        "id": 3,
+        "name": "Priya",
+        "marks": [
+            95,
+            92,
+            96
+        ],
+        "total": 283,
+        "grade": "A",
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven"
+    },
+    {
+        "id": 4,
+        "name": "Sneha",
+        "marks": [
+            60,
+            65,
+            70
+        ],
+        "total": 195,
+        "grade": "C",
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis"
+    },
+    {
+        "id": 5,
+        "name": "Kiran",
+        "marks": [
+            45,
+            50,
+            55
+        ],
+        "total": 150,
+        "grade": "C",
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview"
+    }
+]
